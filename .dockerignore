@@ -1,0 +1,17 @@
+.git/
+node_modules/
+frontend/
+backend/node_modules/
+backend/.cache/
+backend/tests/
+.cache/
+.env
+.env.*
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.log
+*.sqlite*
+*.db
+.DS_Store
+Logo.png

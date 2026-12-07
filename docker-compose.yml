@@ -1,0 +1,23 @@
+services:
+  carego-backend:
+    build:
+      context: .
+      dockerfile: ./backend/Dockerfile
+    image: carego-backend:latest
+    container_name: carego-backend
+    ports:
+      - "8787:8787"
+    env_file:
+      - ./backend/.env
+    environment:
+      PORT: "8787"
+      NODE_ENV: ${CAREGO_NODE_ENV:-production}
+    volumes:
+      - ./backend/.cache:/app/backend/.cache
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/health').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s

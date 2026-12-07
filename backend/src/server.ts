@@ -77,6 +77,7 @@ function logUsage(event: Record<string, unknown>) {
 
 export function createApp(deps: AppDependencies = {}) {
   const app = express();
+  app.set("trust proxy", 1);
   const cache = deps.cache ?? new ResearchCache();
   const rateLimiter = deps.rateLimiter ?? new SlidingWindowRateLimiter();
   const placesRateLimiter =
@@ -695,7 +696,7 @@ export function createApp(deps: AppDependencies = {}) {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const app = createApp();
-  app.listen(config.port, () => {
+  app.listen(config.port, "0.0.0.0", () => {
     const safeStatus = getSafeConfigStatus();
     console.log(
       `CareGo universal cost-comparison backend listening on http://localhost:${config.port}`,
