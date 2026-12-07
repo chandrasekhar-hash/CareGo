@@ -1,0 +1,27 @@
+{
+  "name": "carego-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --watch-path=src --watch-path=.env --experimental-strip-types src/server.ts",
+    "start": "node --experimental-strip-types src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-concurrency=1 --experimental-strip-types tests/research.test.ts tests/hospitals.test.ts tests/auth.test.ts tests/patientOverview.test.ts tests/patientProfile.test.ts tests/medicalDocuments.test.ts tests/medicalCaseFile.test.ts tests/patientHospitalDiscovery.test.ts tests/patientQuotations.test.ts tests/patientJourney.test.ts",
+    "import:hospitals": "node --experimental-strip-types src/importHospitals.ts",
+    "auth:create-admin": "node --experimental-strip-types src/bootstrapAdmin.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "multer": "^2.5.0",
+    "world-countries": "^5.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,24 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+!.env.example
+.vite/
+*.log
+*.tsbuildinfo
+*.sqlite*
+*.db
+logs/
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend
+backend/node_modules/
+backend/dist/
+backend/.cache/
+backend/.env

@@ -1,0 +1,1551 @@
+{
+  "catalogueVersion": "2026.1",
+  "classificationStandards": [
+    {
+      "standard": "WHO ICD-11",
+      "scope": "Disease, disorder, and health condition grouping context",
+      "license": "CC BY-ND 3.0 IGO (attribution required; official codes unmodified; commercial use permitted)",
+      "status": "Reference taxonomy metadata"
+    },
+    {
+      "standard": "CMS ICD-10-PCS",
+      "scope": "Surgical and medical procedure root classification context",
+      "license": "United States Public Domain",
+      "status": "Public domain procedure framework"
+    },
+    {
+      "standard": "SNOMED CT",
+      "scope": "Not bundled without Affiliate License",
+      "license": "SNOMED International Affiliate License required for terminology distribution",
+      "status": "Excluded from redistribution pending affiliate registration"
+    }
+  ],
+  "departments": [
+    {
+      "departmentId": "cardiology-cardiac-surgery",
+      "name": "Cardiology and Cardiac Surgery",
+      "shortDescription": "Heart conditions, coronary bypass, stents, valves, and rhythm disorders.",
+      "iconName": "HeartPulse",
+      "displayOrder": 1,
+      "active": true
+    },
+    {
+      "departmentId": "orthopaedics",
+      "name": "Orthopaedics",
+      "shortDescription": "Joint replacements, spine surgery, sports ligaments, and fracture care.",
+      "iconName": "Bone",
+      "displayOrder": 2,
+      "active": true
+    },
+    {
+      "departmentId": "oncology",
+      "name": "Oncology",
+      "shortDescription": "Cancer surgery, chemotherapy, radiotherapy, immunotherapy, and BMT.",
+      "iconName": "ShieldPlus",
+      "displayOrder": 3,
+      "active": true
+    },
+    {
+      "departmentId": "neurology-neurosurgery",
+      "name": "Neurology and Neurosurgery",
+      "shortDescription": "Brain and spinal tumours, DBS, epilepsy, aneurysms, and stroke care.",
+      "iconName": "Brain",
+      "displayOrder": 4,
+      "active": true
+    },
+    {
+      "departmentId": "organ-transplantation",
+      "name": "Organ Transplantation",
+      "shortDescription": "Living and deceased donor liver, kidney, heart, lung, and corneal transplants.",
+      "iconName": "HeartHandshake",
+      "displayOrder": 5,
+      "active": true
+    },
+    {
+      "departmentId": "gastroenterology-hepatology",
+      "name": "Gastroenterology and Hepatology",
+      "shortDescription": "Digestive surgery, endoscopy, ERCP, gallbladder, liver, and IBD care.",
+      "iconName": "Pill",
+      "displayOrder": 6,
+      "active": true
+    },
+    {
+      "departmentId": "urology",
+      "name": "Urology",
+      "shortDescription": "Kidney stones, prostate surgery (TURP/HoLEP), robotic urology, and strictures.",
+      "iconName": "Droplets",
+      "displayOrder": 7,
+      "active": true
+    },
+    {
+      "departmentId": "nephrology",
+      "name": "Nephrology",
+      "shortDescription": "Chronic kidney disease management, haemodialysis, CAPD, and renal biopsy.",
+      "iconName": "Activity",
+      "displayOrder": 8,
+      "active": true
+    },
+    {
+      "departmentId": "fertility-reproductive-medicine",
+      "name": "Fertility and Reproductive Medicine",
+      "shortDescription": "IVF, ICSI, fertility evaluation, egg/embryo freezing, and male infertility.",
+      "iconName": "Baby",
+      "displayOrder": 9,
+      "active": true
+    },
+    {
+      "departmentId": "obstetrics-gynaecology",
+      "name": "Obstetrics and Gynaecology",
+      "shortDescription": "Hysterectomy, fibroid myomectomy, endometriosis, and maternity care.",
+      "iconName": "Heart",
+      "displayOrder": 10,
+      "active": true
+    },
+    {
+      "departmentId": "pulmonology-respiratory-medicine",
+      "name": "Pulmonology and Respiratory Medicine",
+      "shortDescription": "COPD care, bronchoscopy, thoracic lung surgery, and sleep disorders.",
+      "iconName": "Wind",
+      "displayOrder": 11,
+      "active": true
+    },
+    {
+      "departmentId": "ent",
+      "name": "ENT",
+      "shortDescription": "Cochlear implants, sinus surgery, septoplasty, tonsils, and ear surgery.",
+      "iconName": "Ear",
+      "displayOrder": 12,
+      "active": true
+    },
+    {
+      "departmentId": "ophthalmology",
+      "name": "Ophthalmology",
+      "shortDescription": "Cataract surgery, LASIK, retinal detachment repair, and glaucoma.",
+      "iconName": "Eye",
+      "displayOrder": 13,
+      "active": true
+    },
+    {
+      "departmentId": "dentistry",
+      "name": "Dentistry",
+      "shortDescription": "Dental implants, full mouth rehabilitation, root canals, crowns, and oral surgery.",
+      "iconName": "Smile",
+      "displayOrder": 14,
+      "active": true
+    },
+    {
+      "departmentId": "dermatology",
+      "name": "Dermatology",
+      "shortDescription": "Psoriasis, vitiligo therapies, skin cancer excision, and laser dermatology.",
+      "iconName": "Sparkles",
+      "displayOrder": 15,
+      "active": true
+    },
+    {
+      "departmentId": "plastic-reconstructive-surgery",
+      "name": "Plastic and Reconstructive Surgery",
+      "shortDescription": "Burn reconstruction, microsurgery flaps, cleft repair, and post-cancer reconstruction.",
+      "iconName": "Layers",
+      "displayOrder": 16,
+      "active": true
+    },
+    {
+      "departmentId": "general-laparoscopic-surgery",
+      "name": "General and Laparoscopic Surgery",
+      "shortDescription": "Minimally invasive hernia repair, appendectomy, piles, and thyroid surgery.",
+      "iconName": "Stethoscope",
+      "displayOrder": 17,
+      "active": true
+    },
+    {
+      "departmentId": "bariatric-metabolic-surgery",
+      "name": "Bariatric and Metabolic Surgery",
+      "shortDescription": "Sleeve gastrectomy, gastric bypass, and surgical diabetes management.",
+      "iconName": "Scale",
+      "displayOrder": 18,
+      "active": true
+    },
+    {
+      "departmentId": "paediatrics",
+      "name": "Paediatrics",
+      "shortDescription": "Paediatric heart repair, scoliosis, NICU, and childhood transplants.",
+      "iconName": "Users",
+      "displayOrder": 19,
+      "active": true
+    },
+    {
+      "departmentId": "rheumatology",
+      "name": "Rheumatology",
+      "shortDescription": "Rheumatoid arthritis biologics, lupus, and autoimmune joint conditions.",
+      "iconName": "Accessibility",
+      "displayOrder": 20,
+      "active": true
+    },
+    {
+      "departmentId": "endocrinology",
+      "name": "Endocrinology",
+      "shortDescription": "Thyroid, parathyroid, adrenal, pituitary, and complex diabetes care.",
+      "iconName": "FlaskConical",
+      "displayOrder": 21,
+      "active": true
+    },
+    {
+      "departmentId": "vascular-surgery",
+      "name": "Vascular Surgery",
+      "shortDescription": "EVAR aneurysm repair, carotid surgery, varicose veins, and bypass.",
+      "iconName": "GitBranch",
+      "displayOrder": 22,
+      "active": true
+    },
+    {
+      "departmentId": "emergency-critical-care",
+      "name": "Emergency and Critical Care",
+      "shortDescription": "ICU support, polytrauma stabilisation, sepsis, and ventilator care.",
+      "iconName": "Siren",
+      "displayOrder": 23,
+      "active": true
+    },
+    {
+      "departmentId": "other-not-sure",
+      "name": "Other / Not Sure",
+      "shortDescription": "Search universally or request second-opinion & multi-specialty diagnostics.",
+      "iconName": "HelpCircle",
+      "displayOrder": 24,
+      "active": true
+    }
+  ],
+  "treatments": [
+    {
+      "treatmentId": "card-coronary-artery-disease",
+      "treatmentName": "Coronary Artery Disease",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Condition",
+      "synonyms": ["CAD", "Ischaemic Heart Disease", "Coronary Heart Disease"],
+      "description": "Narrowing of coronary arteries diagnosed prior to selecting medical therapy, angioplasty, or bypass surgery.",
+      "procedureType": null,
+      "standardClassification": "WHO ICD-11: BA80–BA8Z",
+      "active": true
+    },
+    {
+      "treatmentId": "card-cabg",
+      "treatmentName": "Coronary Artery Bypass Grafting (CABG)",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["CABG", "Heart Bypass Surgery", "Coronary Bypass", "Open Heart Bypass"],
+      "description": "Surgical grafting to bypass blocked coronary arteries and restore heart muscle blood flow.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0210-0213",
+      "active": true
+    },
+    {
+      "treatmentId": "card-angioplasty",
+      "treatmentName": "Angioplasty",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Interventional Procedure",
+      "synonyms": ["PCI", "Coronary Angioplasty", "Heart Stent Placement", "PTCA"],
+      "description": "Catheter-based balloon dilation and drug-eluting stent placement for blocked coronary arteries.",
+      "procedureType": "Interventional",
+      "standardClassification": "ICD-10-PCS: 0270",
+      "active": true
+    },
+    {
+      "treatmentId": "card-valve-replacement",
+      "treatmentName": "Heart Valve Replacement",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["AVR", "MVR", "TAVR", "TAVI", "Aortic Valve Replacement", "Mitral Valve Replacement"],
+      "description": "Surgical or transcatheter replacement of a damaged aortic or mitral heart valve.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 02RF-02RG",
+      "active": true
+    },
+    {
+      "treatmentId": "card-valve-repair",
+      "treatmentName": "Heart Valve Repair",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Mitral Valve Repair", "Tricuspid Valve Repair", "Valvuloplasty"],
+      "description": "Surgical reconstruction of native heart valve leaflets or annulus without prosthetic replacement.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 02QG-02QJ",
+      "active": true
+    },
+    {
+      "treatmentId": "card-pacemaker",
+      "treatmentName": "Pacemaker Implantation",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Interventional Procedure",
+      "synonyms": ["Permanent Pacemaker", "PPI", "Single or Dual Chamber Pacemaker", "ICD"],
+      "description": "Implantation of a cardiac rhythm device and leads to regulate slow or irregular heartbeats.",
+      "procedureType": "Interventional",
+      "standardClassification": "ICD-10-PCS: 0JH6",
+      "active": true
+    },
+    {
+      "treatmentId": "card-afib-treatment",
+      "treatmentName": "Atrial Fibrillation Treatment",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Condition & Therapy",
+      "synonyms": ["AFib", "Catheter Ablation", "RF Ablation", "Cryoablation"],
+      "description": "Electrophysiology ablation or rhythm-control care for atrial fibrillation.",
+      "procedureType": "Interventional",
+      "standardClassification": "WHO ICD-11: BC81.3",
+      "active": true
+    },
+    {
+      "treatmentId": "card-congenital-heart-surgery",
+      "treatmentName": "Congenital Heart Surgery",
+      "departmentId": "cardiology-cardiac-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["ASD Closure", "VSD Closure", "Adult Congenital Cardiac Repair"],
+      "description": "Surgical or device correction of structural heart defects present from birth.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: LA85",
+      "active": true
+    },
+
+    {
+      "treatmentId": "ortho-tkr",
+      "treatmentName": "Total Knee Replacement",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["TKR", "Total Knee Arthroplasty", "Knee Replacement", "Robotic Knee Replacement"],
+      "description": "Resurfacing of the femur, tibia, and kneecap surfaces with prosthetic joint components.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0SRC-0SRD",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-thr",
+      "treatmentName": "Total Hip Replacement",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["THR", "Total Hip Arthroplasty", "Hip Replacement"],
+      "description": "Replacement of both the femoral head and acetabular socket with hip prostheses.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0SR9-0SRB",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-pkr",
+      "treatmentName": "Partial Knee Replacement",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["PKR", "Unicompartmental Knee Replacement", "UKR"],
+      "description": "Targeted replacement of only the damaged medial or lateral compartment of the knee.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0SRC",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-hip-resurfacing",
+      "treatmentName": "Hip Resurfacing",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["Birmingham Hip Resurfacing", "BHR"],
+      "description": "Bone-conserving hip procedure capping the femoral head rather than removing it.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0SR9",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-spinal-fusion",
+      "treatmentName": "Spinal Fusion",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["TLIF", "PLIF", "ACDF", "Lumbar Spine Fusion", "Spine Surgery"],
+      "description": "Joining two or more vertebrae using bone graft and instrumentation to stabilise painful spine segments.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0SG0-0RG1",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-disc-replacement",
+      "treatmentName": "Disc Replacement",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["Artificial Disc Replacement", "ADR", "Cervical Disc Replacement"],
+      "description": "Motion-preserving replacement of a degenerated cervical or lumbar intervertebral disc.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0RR3-0SR2",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-acl-reconstruction",
+      "treatmentName": "ACL Reconstruction",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["Anterior Cruciate Ligament Surgery", "Arthroscopic ACL Repair"],
+      "description": "Arthroscopic replacement of a torn anterior cruciate knee ligament using tendon graft.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0MQN",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-shoulder-replacement",
+      "treatmentName": "Shoulder Replacement",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["Total Shoulder Arthroplasty", "Reverse Shoulder Replacement"],
+      "description": "Anatomic or reverse prosthetic replacement of the glenohumeral shoulder joint.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0RRJ-0RRK",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-fracture-repair",
+      "treatmentName": "Fracture Repair",
+      "departmentId": "orthopaedics",
+      "category": "Surgical Procedure",
+      "synonyms": ["ORIF", "Open Reduction Internal Fixation", "Bone Plate Fixation"],
+      "description": "Surgical alignment and internal fixation of complex bone fractures with plates, rods, or screws.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0QS",
+      "active": true
+    },
+    {
+      "treatmentId": "ortho-knee-osteoarthritis",
+      "treatmentName": "Knee Osteoarthritis",
+      "departmentId": "orthopaedics",
+      "category": "Condition",
+      "synonyms": ["Degenerative Knee Joint Disease", "Knee Arthritis"],
+      "description": "Wear-and-tear degeneration of knee cartilage evaluated for physiotherapy, injections, or arthroplasty.",
+      "procedureType": null,
+      "standardClassification": "WHO ICD-11: FA01",
+      "active": true
+    },
+
+    {
+      "treatmentId": "onc-breast-cancer",
+      "treatmentName": "Breast Cancer Treatment",
+      "departmentId": "oncology",
+      "category": "Multimodal Oncology Care",
+      "synonyms": ["Breast Carcinoma Care", "Lumpectomy", "Mastectomy"],
+      "description": "Stage-based multidisciplinary care encompassing surgery, systemic therapy, and radiation.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: 2C6Z",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-lung-cancer",
+      "treatmentName": "Lung Cancer Treatment",
+      "departmentId": "oncology",
+      "category": "Multimodal Oncology Care",
+      "synonyms": ["NSCLC Treatment", "Pulmonary Oncology", "Lung Carcinoma"],
+      "description": "Combined surgical resection, targeted therapy, immunotherapy, or radiotherapy for lung malignancies.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: 2C25",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-colorectal-cancer",
+      "treatmentName": "Colorectal Cancer Treatment",
+      "departmentId": "oncology",
+      "category": "Multimodal Oncology Care",
+      "synonyms": ["Colon Cancer Treatment", "Rectal Cancer Surgery", "Colectomy"],
+      "description": "Coordinated colorectal surgical resection and adjuvant chemotherapy or chemoradiation.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: 2B90",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-prostate-cancer",
+      "treatmentName": "Prostate Cancer Treatment",
+      "departmentId": "oncology",
+      "category": "Multimodal Oncology Care",
+      "synonyms": ["Prostate Carcinoma", "Hormone & Radiation Oncology"],
+      "description": "Robotic surgery, precision radiotherapy, or systemic therapy for prostate adenocarcinoma.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: 2C82",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-cancer-surgery",
+      "treatmentName": "Cancer Surgery",
+      "departmentId": "oncology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Surgical Oncology", "Oncologic Resection", "Tumour Excision"],
+      "description": "Curative or staging surgical removal of solid tumours and regional lymph nodes.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: Root Operation Excision/Resection",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-chemotherapy",
+      "treatmentName": "Chemotherapy",
+      "departmentId": "oncology",
+      "category": "Medical Therapy",
+      "synonyms": ["Systemic Chemo Infusion", "Adjuvant Chemotherapy", "Neoadjuvant Chemotherapy"],
+      "description": "Cycle-based systemic anticancer drug infusions administered in daycare or inpatient settings.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "ICD-10-PCS: 3E03-3E04",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-radiotherapy",
+      "treatmentName": "Radiotherapy",
+      "departmentId": "oncology",
+      "category": "Therapeutic Procedure",
+      "synonyms": ["Radiation Therapy", "IMRT", "IGRT", "SBRT", "CyberKnife"],
+      "description": "Targeted external-beam or brachytherapy radiation fractions planned by medical physicists.",
+      "procedureType": "Interventional",
+      "standardClassification": "ICD-10-PCS: D Section Radiation",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-immunotherapy",
+      "treatmentName": "Immunotherapy",
+      "departmentId": "oncology",
+      "category": "Medical Therapy",
+      "synonyms": ["Checkpoint Inhibitors", "Pembrolizumab", "Nivolumab", "Targeted Biologics"],
+      "description": "Monoclonal antibody and immune-checkpoint therapies tailored to tumour biomarkers.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "ICD-10-PCS: XW03-XW04",
+      "active": true
+    },
+    {
+      "treatmentId": "onc-bmt",
+      "treatmentName": "Bone Marrow Transplant",
+      "departmentId": "oncology",
+      "category": "Transplant Procedure",
+      "synonyms": ["BMT", "HSCT", "Stem Cell Transplant", "Allogeneic Transplant", "Autologous Transplant"],
+      "description": "Haematopoietic stem cell transplantation with conditioning chemotherapy and HEPA-filtered isolation.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 3023-3024",
+      "active": true
+    },
+
+    {
+      "treatmentId": "neuro-brain-tumour-surgery",
+      "treatmentName": "Brain Tumour Surgery",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Craniotomy", "Glioma Resection", "Meningioma Surgery", "Awake Craniotomy"],
+      "description": "Microsurgical or stereotactic resection of benign or malignant intracranial tumours.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 00B0",
+      "active": true
+    },
+    {
+      "treatmentId": "neuro-dbs",
+      "treatmentName": "Deep Brain Stimulation",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["DBS", "DBS Pacemaker", "Parkinson's Brain Surgery"],
+      "description": "Stereotactic placement of brain electrodes and an implantable pulse generator for movement disorders.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 00H0",
+      "active": true
+    },
+    {
+      "treatmentId": "neuro-epilepsy-surgery",
+      "treatmentName": "Epilepsy Surgery",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Seizure Focus Resection", "Temporal Lobectomy", "VNS Implantation"],
+      "description": "Surgical resection or neuromodulation for drug-resistant focal or generalised epilepsy.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: 8A60",
+      "active": true
+    },
+    {
+      "treatmentId": "neuro-spinal-tumour-surgery",
+      "treatmentName": "Spinal Tumour Surgery",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Intradural Spinal Tumour Resection", "Spinal Cord Decompression"],
+      "description": "Microsurgical excision of spinal cord or vertebral column tumours with neuromonitoring.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 00BV-00BW",
+      "active": true
+    },
+    {
+      "treatmentId": "neuro-aneurysm-treatment",
+      "treatmentName": "Aneurysm Treatment",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Interventional & Surgical",
+      "synonyms": ["Brain Aneurysm Coiling", "Aneurysm Clipping", "Flow Diverter Stent"],
+      "description": "Endovascular coiling or microsurgical clipping of cerebral aneurysms to prevent rupture.",
+      "procedureType": "Interventional",
+      "standardClassification": "ICD-10-PCS: 03VG",
+      "active": true
+    },
+    {
+      "treatmentId": "neuro-parkinsons-treatment",
+      "treatmentName": "Parkinson's Disease Treatment",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Condition & Therapy",
+      "synonyms": ["Movement Disorder Management", "Dopaminergic Optimisation"],
+      "description": "Longitudinal neurology assessment, medication titration, and surgical candidacy evaluation for Parkinson's.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: 8A00.0",
+      "active": true
+    },
+    {
+      "treatmentId": "neuro-stroke-rehab",
+      "treatmentName": "Stroke Thrombectomy & Rehabilitation",
+      "departmentId": "neurology-neurosurgery",
+      "category": "Interventional & Rehab",
+      "synonyms": ["Mechanical Thrombectomy", "Post-Stroke Neurorehabilitation"],
+      "description": "Acute endovascular clot retrieval or structured inpatient neurorehabilitation following stroke.",
+      "procedureType": "Rehabilitative",
+      "standardClassification": "WHO ICD-11: 8B11",
+      "active": true
+    },
+
+    {
+      "treatmentId": "txp-liver",
+      "treatmentName": "Liver Transplant",
+      "departmentId": "organ-transplantation",
+      "category": "Transplant Procedure",
+      "synonyms": ["LDLT", "Living Donor Liver Transplant", "Orthotopic Liver Transplant"],
+      "description": "Hepatic transplantation for end-stage liver disease, usually performed with a matched living donor in India.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 0FY0",
+      "active": true
+    },
+    {
+      "treatmentId": "txp-kidney",
+      "treatmentName": "Kidney Transplant",
+      "departmentId": "organ-transplantation",
+      "category": "Transplant Procedure",
+      "synonyms": ["Renal Transplant", "Living Donor Kidney Transplant", "ABO Incompatible Kidney Transplant"],
+      "description": "Surgical transplantation of a healthy donor kidney for end-stage renal failure.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 0TY0-0TY1",
+      "active": true
+    },
+    {
+      "treatmentId": "txp-heart",
+      "treatmentName": "Heart Transplant",
+      "departmentId": "organ-transplantation",
+      "category": "Transplant Procedure",
+      "synonyms": ["Cardiac Transplantation", "End-Stage Heart Failure Transplant"],
+      "description": "Orthotopic donor heart transplantation for refractory advanced heart failure.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 02YA",
+      "active": true
+    },
+    {
+      "treatmentId": "txp-lung",
+      "treatmentName": "Lung Transplant",
+      "departmentId": "organ-transplantation",
+      "category": "Transplant Procedure",
+      "synonyms": ["Single Lung Transplant", "Double Lung Transplant"],
+      "description": "Single or bilateral lung transplantation for advanced pulmonary fibrosis, COPD, or cystic fibrosis.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 0BY",
+      "active": true
+    },
+    {
+      "treatmentId": "txp-corneal",
+      "treatmentName": "Corneal Transplant",
+      "departmentId": "organ-transplantation",
+      "category": "Transplant Procedure",
+      "synonyms": ["Keratoplasty", "Penetrating Keratoplasty", "DMEK", "DSEK"],
+      "description": "Replacement of diseased corneal tissue with healthy donor corneal graft to restore vision.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 08R8-08R9",
+      "active": true
+    },
+
+    {
+      "treatmentId": "gastro-cholecystectomy",
+      "treatmentName": "Laparoscopic Cholecystectomy",
+      "departmentId": "gastroenterology-hepatology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Gallbladder Removal Surgery", "Gallstones Surgery"],
+      "description": "Keyhole laparoscopic removal of the gallbladder for symptomatic gallstones or cholecystitis.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0FT4",
+      "active": true
+    },
+    {
+      "treatmentId": "gastro-ercp",
+      "treatmentName": "ERCP (Endoscopic Bile Duct Procedure)",
+      "departmentId": "gastroenterology-hepatology",
+      "category": "Interventional Procedure",
+      "synonyms": ["Endoscopic Retrograde Cholangiopancreatography", "Bile Duct Stone Extraction", "Biliary Stenting"],
+      "description": "Combined endoscopy and fluoroscopy to remove bile duct stones or place biliary stents.",
+      "procedureType": "Interventional",
+      "standardClassification": "WHO ICD-11: DC14",
+      "active": true
+    },
+    {
+      "treatmentId": "gastro-endoscopy-colonoscopy",
+      "treatmentName": "Endoscopy and Colonoscopy Evaluation",
+      "departmentId": "gastroenterology-hepatology",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Upper GI Endoscopy", "OGD", "Polypectomy Colonoscopy"],
+      "description": "Diagnostic and biopsy endoscopic examination of the upper and lower gastrointestinal tract.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "ICD-10-PCS: 0DJ0-0DJD",
+      "active": true
+    },
+    {
+      "treatmentId": "gastro-crohns-ibd",
+      "treatmentName": "Inflammatory Bowel Disease (Crohn's) Treatment",
+      "departmentId": "gastroenterology-hepatology",
+      "category": "Condition & Therapy",
+      "synonyms": ["Crohn's Disease", "Ulcerative Colitis", "IBD Biologics"],
+      "description": "Medical biologic infusions, monitoring, or intestinal resection for Crohn's and ulcerative colitis.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: DD70-DD71",
+      "active": true
+    },
+    {
+      "treatmentId": "gastro-cirrhosis",
+      "treatmentName": "Liver Cirrhosis Management",
+      "departmentId": "gastroenterology-hepatology",
+      "category": "Condition",
+      "synonyms": ["Chronic Liver Disease", "Portal Hypertension", "Decompensated Cirrhosis"],
+      "description": "Hepatology management of fibrosis, varices, and transplant candidacy assessment.",
+      "procedureType": null,
+      "standardClassification": "WHO ICD-11: DB93",
+      "active": true
+    },
+
+    {
+      "treatmentId": "uro-kidney-stone",
+      "treatmentName": "Kidney Stone Surgery (PCNL / RIRS / Lithotripsy)",
+      "departmentId": "urology",
+      "category": "Surgical Procedure",
+      "synonyms": ["PCNL", "RIRS", "ESWL", "Ureteroscopy", "Laser Stone Removal"],
+      "description": "Endoscopic laser fragmentation or percutaneous extraction of renal and ureteric calculi.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0TC",
+      "active": true
+    },
+    {
+      "treatmentId": "uro-turp",
+      "treatmentName": "TURP (Prostate Enlargement Surgery)",
+      "departmentId": "urology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Transurethral Resection of the Prostate", "BPH Surgery"],
+      "description": "Endoscopic resection of excess prostatic tissue to relieve benign prostatic obstruction.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0VB0",
+      "active": true
+    },
+    {
+      "treatmentId": "uro-holep",
+      "treatmentName": "HoLEP Laser Prostate Surgery",
+      "departmentId": "urology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Holmium Laser Enucleation of Prostate"],
+      "description": "Minimally invasive holmium laser enucleation for moderate to very large prostate glands.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0VT0",
+      "active": true
+    },
+    {
+      "treatmentId": "uro-radical-prostatectomy",
+      "treatmentName": "Robotic Radical Prostatectomy",
+      "departmentId": "urology",
+      "category": "Surgical Procedure",
+      "synonyms": ["RARP", "Prostate Cancer Surgery", "Prostatectomy"],
+      "description": "Robotic nerve-sparing surgical removal of the prostate gland and seminal vesicles.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0VT0",
+      "active": true
+    },
+    {
+      "treatmentId": "uro-urethroplasty",
+      "treatmentName": "Urethroplasty",
+      "departmentId": "urology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Urethral Stricture Reconstruction", "Buccal Mucosa Graft Urethroplasty"],
+      "description": "Reconstructive urological repair of scarred or narrowed segments of the urethra.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0TQD",
+      "active": true
+    },
+
+    {
+      "treatmentId": "neph-ckd",
+      "treatmentName": "Chronic Kidney Disease Management",
+      "departmentId": "nephrology",
+      "category": "Condition",
+      "synonyms": ["CKD", "Renal Insufficiency Care", "Diabetic Nephropathy"],
+      "description": "Stage-directed medical preservation of kidney function prior to dialysis or transplantation.",
+      "procedureType": null,
+      "standardClassification": "WHO ICD-11: GB61",
+      "active": true
+    },
+    {
+      "treatmentId": "neph-haemodialysis",
+      "treatmentName": "Haemodialysis Program",
+      "departmentId": "nephrology",
+      "category": "Medical Therapy",
+      "synonyms": ["Hemodialysis", "In-Centre Dialysis Sessions"],
+      "description": "Scheduled extracorporeal blood filtration sessions in accredited renal dialysis units.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "ICD-10-PCS: 5A1D",
+      "active": true
+    },
+    {
+      "treatmentId": "neph-capd",
+      "treatmentName": "Peritoneal Dialysis (CAPD)",
+      "departmentId": "nephrology",
+      "category": "Medical Therapy",
+      "synonyms": ["CAPD", "Home Peritoneal Dialysis"],
+      "description": "Catheter placement and training for home-based continuous peritoneal dialysis.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "ICD-10-PCS: 3E1M",
+      "active": true
+    },
+    {
+      "treatmentId": "neph-renal-biopsy",
+      "treatmentName": "Renal Biopsy",
+      "departmentId": "nephrology",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Kidney Biopsy", "Ultrasound Guided Renal Biopsy"],
+      "description": "Image-guided core tissue sampling to diagnose glomerular or transplant kidney pathology.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "ICD-10-PCS: 0TB0-0TB1",
+      "active": true
+    },
+
+    {
+      "treatmentId": "fert-ivf",
+      "treatmentName": "IVF",
+      "departmentId": "fertility-reproductive-medicine",
+      "category": "Reproductive Procedure",
+      "synonyms": ["In Vitro Fertilisation", "In Vitro Fertilization", "Test Tube Baby", "IVF Cycle"],
+      "description": "Controlled ovarian stimulation, egg retrieval, laboratory fertilisation, and embryo transfer.",
+      "procedureType": "Reproductive",
+      "standardClassification": "WHO ICD-11: GA31 / Assisted Reproduction",
+      "active": true
+    },
+    {
+      "treatmentId": "fert-icsi",
+      "treatmentName": "ICSI",
+      "departmentId": "fertility-reproductive-medicine",
+      "category": "Reproductive Procedure",
+      "synonyms": ["Intracytoplasmic Sperm Injection", "IVF with ICSI"],
+      "description": "Micromanipulation injection of a single selected sperm directly into each mature oocyte.",
+      "procedureType": "Reproductive",
+      "standardClassification": "Assisted Reproduction Micromanipulation",
+      "active": true
+    },
+    {
+      "treatmentId": "fert-evaluation",
+      "treatmentName": "Fertility Evaluation",
+      "departmentId": "fertility-reproductive-medicine",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Infertility Workup", "AMH Test", "Follicular Monitoring", "Semen Analysis"],
+      "description": "Comprehensive hormonal, ultrasound, tubal patency, and male factor diagnostic assessment.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "WHO ICD-11: GA31",
+      "active": true
+    },
+    {
+      "treatmentId": "fert-egg-freezing",
+      "treatmentName": "Egg Freezing",
+      "departmentId": "fertility-reproductive-medicine",
+      "category": "Reproductive Procedure",
+      "synonyms": ["Oocyte Cryopreservation", "Fertility Preservation"],
+      "description": "Ovarian stimulation, oocyte retrieval, and vitrification storage for future family planning.",
+      "procedureType": "Reproductive",
+      "standardClassification": "Reproductive Cryopreservation",
+      "active": true
+    },
+    {
+      "treatmentId": "fert-embryo-freezing",
+      "treatmentName": "Embryo Freezing",
+      "departmentId": "fertility-reproductive-medicine",
+      "category": "Reproductive Procedure",
+      "synonyms": ["Embryo Cryopreservation", "Frozen Embryo Transfer", "FET"],
+      "description": "Vitrification storage and subsequent endometrial preparation for frozen embryo transfer.",
+      "procedureType": "Reproductive",
+      "standardClassification": "Reproductive Cryopreservation",
+      "active": true
+    },
+    {
+      "treatmentId": "fert-male-infertility",
+      "treatmentName": "Male Infertility Treatment",
+      "departmentId": "fertility-reproductive-medicine",
+      "category": "Condition & Therapy",
+      "synonyms": ["Micro-TESE", "PESA", "TESA", "Azoospermia Care"],
+      "description": "Diagnostic andrology plus surgical sperm retrieval procedures such as PESA, TESA, or micro-TESE.",
+      "procedureType": "Reproductive",
+      "standardClassification": "WHO ICD-11: GB04",
+      "active": true
+    },
+
+    {
+      "treatmentId": "obgyn-hysterectomy",
+      "treatmentName": "Hysterectomy",
+      "departmentId": "obstetrics-gynaecology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Laparoscopic Hysterectomy", "TLH", "Robotic Hysterectomy"],
+      "description": "Total or subtotal removal of the uterus via laparoscopic, robotic, vaginal, or abdominal approach.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0UT9",
+      "active": true
+    },
+    {
+      "treatmentId": "obgyn-myomectomy",
+      "treatmentName": "Uterine Fibroid Myomectomy",
+      "departmentId": "obstetrics-gynaecology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Fibroid Removal Surgery", "Laparoscopic Myomectomy"],
+      "description": "Fertility-preserving surgical excision of symptomatic uterine leiomyomas (fibroids).",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0UB9",
+      "active": true
+    },
+    {
+      "treatmentId": "obgyn-endometriosis",
+      "treatmentName": "Endometriosis Excision Surgery",
+      "departmentId": "obstetrics-gynaecology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Deep Infiltrating Endometriosis Surgery", "Laparoscopic Endometriosis"],
+      "description": "Laparoscopic excision of deep pelvic endometriosis implants and endometriomas.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: GA10",
+      "active": true
+    },
+    {
+      "treatmentId": "obgyn-ovarian-cystectomy",
+      "treatmentName": "Ovarian Cystectomy",
+      "departmentId": "obstetrics-gynaecology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Laparoscopic Ovarian Cyst Removal"],
+      "description": "Minimally invasive removal of benign ovarian cysts while preserving healthy ovarian tissue.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0UB2",
+      "active": true
+    },
+    {
+      "treatmentId": "obgyn-csection",
+      "treatmentName": "Caesarean Delivery Package",
+      "departmentId": "obstetrics-gynaecology",
+      "category": "Surgical Procedure",
+      "synonyms": ["C-Section", "LSCS", "Maternity Delivery"],
+      "description": "Planned or urgent surgical obstetric delivery with maternal and newborn postnatal care.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 10D0",
+      "active": true
+    },
+
+    {
+      "treatmentId": "pulm-bronchoscopy",
+      "treatmentName": "Bronchoscopy and EBUS",
+      "departmentId": "pulmonology-respiratory-medicine",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Endobronchial Ultrasound", "EBUS-TBNA", "Lung Biopsy"],
+      "description": "Flexible airway inspection and ultrasound-guided lymph node biopsy for chest diagnosis.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "ICD-10-PCS: 0BJ0",
+      "active": true
+    },
+    {
+      "treatmentId": "pulm-lobectomy",
+      "treatmentName": "Thoracoscopic Lung Lobectomy",
+      "departmentId": "pulmonology-respiratory-medicine",
+      "category": "Surgical Procedure",
+      "synonyms": ["VATS Lobectomy", "Lung Nodule Resection"],
+      "description": "Video-assisted keyhole removal of a lung lobe for early lung malignancy or localised disease.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0BT",
+      "active": true
+    },
+    {
+      "treatmentId": "pulm-copd",
+      "treatmentName": "COPD Management Program",
+      "departmentId": "pulmonology-respiratory-medicine",
+      "category": "Condition & Therapy",
+      "synonyms": ["Chronic Obstructive Pulmonary Disease", "Pulmonary Rehabilitation"],
+      "description": "Spirometry staging, inhaled pharmacotherapy, and supervised pulmonary rehabilitation for COPD.",
+      "procedureType": "Rehabilitative",
+      "standardClassification": "WHO ICD-11: CA22",
+      "active": true
+    },
+    {
+      "treatmentId": "pulm-sleep-apnoea",
+      "treatmentName": "Sleep Apnoea Study and Therapy",
+      "departmentId": "pulmonology-respiratory-medicine",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Polysomnography", "OSA Treatment", "CPAP Titration"],
+      "description": "Overnight sleep laboratory diagnostics and positive airway pressure titration for sleep apnoea.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "WHO ICD-11: 7A41",
+      "active": true
+    },
+
+    {
+      "treatmentId": "ent-cochlear-implant",
+      "treatmentName": "Cochlear Implant Surgery",
+      "departmentId": "ent",
+      "category": "Surgical Procedure",
+      "synonyms": ["Bionic Ear Surgery", "Profound Hearing Loss Implant"],
+      "description": "Microsurgical implantation of an internal cochlear electrode array and external speech processor.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 09HD",
+      "active": true
+    },
+    {
+      "treatmentId": "ent-septoplasty",
+      "treatmentName": "Septoplasty",
+      "departmentId": "ent",
+      "category": "Surgical Procedure",
+      "synonyms": ["Deviated Nasal Septum Surgery", "Turbinate Reduction"],
+      "description": "Nasal surgery correcting a deviated septum to relieve chronic nasal airway obstruction.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 09QM",
+      "active": true
+    },
+    {
+      "treatmentId": "ent-fess",
+      "treatmentName": "Functional Endoscopic Sinus Surgery (FESS)",
+      "departmentId": "ent",
+      "category": "Surgical Procedure",
+      "synonyms": ["FESS", "Chronic Sinusitis Surgery", "Nasal Polypectomy"],
+      "description": "Endoscopic clearance of blocked paranasal sinuses and nasal polyps without external incisions.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 09B",
+      "active": true
+    },
+    {
+      "treatmentId": "ent-tympanoplasty",
+      "treatmentName": "Tympanoplasty",
+      "departmentId": "ent",
+      "category": "Surgical Procedure",
+      "synonyms": ["Eardrum Repair Surgery", "Mastoidectomy"],
+      "description": "Microsurgical reconstruction of a perforated tympanic membrane or middle ear ossicles.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 09Q7-09Q8",
+      "active": true
+    },
+    {
+      "treatmentId": "ent-tonsillectomy",
+      "treatmentName": "Tonsillectomy and Adenoidectomy",
+      "departmentId": "ent",
+      "category": "Surgical Procedure",
+      "synonyms": ["Coblation Tonsillectomy", "Adenotonsillectomy"],
+      "description": "Surgical removal of enlarged or recurrently infected tonsils and adenoid tissue.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0CTP-0CTQ",
+      "active": true
+    },
+
+    {
+      "treatmentId": "oph-cataract",
+      "treatmentName": "Cataract Surgery",
+      "departmentId": "ophthalmology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Phacoemulsification", "IOL Implant", "Multifocal Lens Cataract"],
+      "description": "Micro-incision phacoemulsification removal of a clouded lens with foldable IOL implantation.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 08DJ-08RJ",
+      "active": true
+    },
+    {
+      "treatmentId": "oph-lasik",
+      "treatmentName": "LASIK / SMILE Refractive Surgery",
+      "departmentId": "ophthalmology",
+      "category": "Surgical Procedure",
+      "synonyms": ["LASIK Laser Eye Surgery", "SMILE", "Femto LASIK", "PRK"],
+      "description": "Excimer or femtosecond laser corneal reshaping to correct myopia, hyperopia, or astigmatism.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 08B8-08B9",
+      "active": true
+    },
+    {
+      "treatmentId": "oph-vitrectomy",
+      "treatmentName": "Retinal Detachment Vitrectomy",
+      "departmentId": "ophthalmology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Pars Plana Vitrectomy", "Retina Reattachment Surgery"],
+      "description": "Microsurgical removal of vitreous gel and laser reattachment of a detached retina.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 08B4-08Q3",
+      "active": true
+    },
+    {
+      "treatmentId": "oph-glaucoma",
+      "treatmentName": "Glaucoma Trabeculectomy",
+      "departmentId": "ophthalmology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Glaucoma Filtration Surgery", "Ahmed Valve Implant"],
+      "description": "Surgical aqueous drainage procedure to lower intraocular pressure and protect the optic nerve.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0812-0813",
+      "active": true
+    },
+
+    {
+      "treatmentId": "dent-implants",
+      "treatmentName": "Dental Implants",
+      "departmentId": "dentistry",
+      "category": "Dental Procedure",
+      "synonyms": ["Titanium Tooth Implant", "Zirconia Implant", "Single Tooth Implant"],
+      "description": "Placement of a biocompatible endosseous implant fixture and prosthetic abutment/crown.",
+      "procedureType": "Dental",
+      "standardClassification": "ICD-10-PCS: 0CHW-0CHX",
+      "active": true
+    },
+    {
+      "treatmentId": "dent-full-mouth-rehab",
+      "treatmentName": "Full Mouth Rehabilitation",
+      "departmentId": "dentistry",
+      "category": "Dental Procedure",
+      "synonyms": ["All-on-4 Implants", "All-on-6 Dental Implants", "Full Arch Restoration"],
+      "description": "Comprehensive upper and lower arch restoration using fixed implant-supported prosthetics or crowns.",
+      "procedureType": "Dental",
+      "standardClassification": "Reconstructive Prosthodontics",
+      "active": true
+    },
+    {
+      "treatmentId": "dent-root-canal",
+      "treatmentName": "Root Canal Treatment",
+      "departmentId": "dentistry",
+      "category": "Dental Procedure",
+      "synonyms": ["RCT", "Endodontic Therapy", "Microscopic Root Canal"],
+      "description": "Removal of infected dental pulp, canal shaping, disinfection, and hermetic obturation.",
+      "procedureType": "Dental",
+      "standardClassification": "Endodontic Therapy",
+      "active": true
+    },
+    {
+      "treatmentId": "dent-crowns",
+      "treatmentName": "Dental Crowns",
+      "departmentId": "dentistry",
+      "category": "Dental Procedure",
+      "synonyms": ["Zirconia Crown", "E-max Crown", "Porcelain Fused Metal Crown", "Dental Veneers"],
+      "description": "Custom CAD/CAM ceramic or zirconia tooth restorations protecting prepared or root-treated teeth.",
+      "procedureType": "Dental",
+      "standardClassification": "Fixed Prosthodontics",
+      "active": true
+    },
+    {
+      "treatmentId": "dent-orthodontics",
+      "treatmentName": "Orthodontic Treatment",
+      "departmentId": "dentistry",
+      "category": "Dental Procedure",
+      "synonyms": ["Clear Aligners", "Invisalign", "Ceramic Braces", "Metal Braces"],
+      "description": "Staged orthodontic bite and alignment correction via fixed brackets or custom clear aligners.",
+      "procedureType": "Dental",
+      "standardClassification": "Orthodontic Alignment",
+      "active": true
+    },
+    {
+      "treatmentId": "dent-oral-surgery",
+      "treatmentName": "Oral Surgery",
+      "departmentId": "dentistry",
+      "category": "Dental Procedure",
+      "synonyms": ["Impacted Wisdom Tooth Extraction", "Bone Grafting", "Sinus Lift", "Orthognathic Surgery"],
+      "description": "Maxillofacial and surgical extractions, sinus augmentation, and bone grafts for implant readiness.",
+      "procedureType": "Dental",
+      "standardClassification": "ICD-10-PCS: 0CB-0CT",
+      "active": true
+    },
+
+    {
+      "treatmentId": "derm-psoriasis-biologics",
+      "treatmentName": "Psoriasis Biologic Therapy",
+      "departmentId": "dermatology",
+      "category": "Condition & Therapy",
+      "synonyms": ["Plaque Psoriasis Biologics", "Anti-IL17 Therapy"],
+      "description": "Targeted systemic biologics and phototherapy for moderate-to-severe plaque psoriasis.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: EA90",
+      "active": true
+    },
+    {
+      "treatmentId": "derm-vitiligo",
+      "treatmentName": "Vitiligo Phototherapy and Melanocyte Grafting",
+      "departmentId": "dermatology",
+      "category": "Therapeutic Procedure",
+      "synonyms": ["NB-UVB Phototherapy", "Vitiligo Cellular Grafting"],
+      "description": "Narrowband UVB phototherapy or autologous melanocyte-keratinocyte transplantation for stable vitiligo.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: ED63.0",
+      "active": true
+    },
+    {
+      "treatmentId": "derm-mohs-surgery",
+      "treatmentName": "Skin Cancer Excision (Mohs Micrographic Surgery)",
+      "departmentId": "dermatology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Basal Cell Carcinoma Excision", "Melanoma Excision", "Mohs Surgery"],
+      "description": "Margin-controlled surgical excision of cutaneous malignancies with reconstruction.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0HB",
+      "active": true
+    },
+    {
+      "treatmentId": "derm-scar-laser",
+      "treatmentName": "Laser Acne Scar & Pigmentation Revision",
+      "departmentId": "dermatology",
+      "category": "Therapeutic Procedure",
+      "synonyms": ["Fractional CO2 Laser", "Microneedling RF"],
+      "description": "Medical-grade fractional ablative or subcision resurfacing for deep atrophic scars.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "Dermatologic Laser Therapy",
+      "active": true
+    },
+
+    {
+      "treatmentId": "plast-breast-reconstruction",
+      "treatmentName": "Post-Cancer Breast Reconstruction",
+      "departmentId": "plastic-reconstructive-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["DIEP Flap Reconstruction", "LD Flap", "Tissue Expander Implant"],
+      "description": "Autologous microsurgical flap or prosthetic breast restoration following mastectomy.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0HR",
+      "active": true
+    },
+    {
+      "treatmentId": "plast-cleft-repair",
+      "treatmentName": "Cleft Lip and Palate Repair",
+      "departmentId": "plastic-reconstructive-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Cheiloplasty", "Palatoplasty"],
+      "description": "Reconstructive closure of congenital lip or palatal clefts for feeding, speech, and symmetry.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0CQ0-0CQ3",
+      "active": true
+    },
+    {
+      "treatmentId": "plast-burn-reconstruction",
+      "treatmentName": "Burn Contracture Reconstruction",
+      "departmentId": "plastic-reconstructive-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Split Skin Grafting", "Scar Contracture Release"],
+      "description": "Surgical release and skin or flap grafting to restore joint mobility and function after burns.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0HR",
+      "active": true
+    },
+    {
+      "treatmentId": "plast-gynaecomastia",
+      "treatmentName": "Gynaecomastia Surgery",
+      "departmentId": "plastic-reconstructive-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Male Breast Reduction", "Glandular Excision Liposuction"],
+      "description": "Combined liposuction and subareolar glandular excision for benign male breast enlargement.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0HB",
+      "active": true
+    },
+
+    {
+      "treatmentId": "gen-hernia-repair",
+      "treatmentName": "Laparoscopic Hernia Repair",
+      "departmentId": "general-laparoscopic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Inguinal Hernia Surgery", "Umbilical Hernia Mesh Repair", "TAPP", "TEP"],
+      "description": "Minimally invasive synthetic mesh reinforcement of abdominal or groin wall hernias.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0YQ-0WQ",
+      "active": true
+    },
+    {
+      "treatmentId": "gen-appendectomy",
+      "treatmentName": "Laparoscopic Appendectomy",
+      "departmentId": "general-laparoscopic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Appendicitis Surgery", "Appendix Removal"],
+      "description": "Keyhole emergency or interval removal of an inflamed vermiform appendix.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0DTJ",
+      "active": true
+    },
+    {
+      "treatmentId": "gen-haemorrhoidectomy",
+      "treatmentName": "Laser & Stapler Haemorrhoidectomy",
+      "departmentId": "general-laparoscopic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Piles Laser Surgery", "MIPH", "LHP"],
+      "description": "Minimally invasive stapler haemorrhoidopexy or laser ablation for Grade III/IV haemorrhoids.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 06BY",
+      "active": true
+    },
+    {
+      "treatmentId": "gen-thyroidectomy",
+      "treatmentName": "Thyroidectomy",
+      "departmentId": "general-laparoscopic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Total Thyroidectomy", "Hemithyroidectomy", "Goitre Surgery"],
+      "description": "Surgical removal of part or all of the thyroid gland for goitre, nodules, or thyroid neoplasia.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0GT",
+      "active": true
+    },
+
+    {
+      "treatmentId": "bar-sleeve-gastrectomy",
+      "treatmentName": "Laparoscopic Sleeve Gastrectomy",
+      "departmentId": "bariatric-metabolic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Gastric Sleeve", "LSG", "Weight Loss Surgery"],
+      "description": "Restrictive laparoscopic resection of the outer stomach curvature reducing gastric volume.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0DB6",
+      "active": true
+    },
+    {
+      "treatmentId": "bar-gastric-bypass",
+      "treatmentName": "Roux-en-Y Gastric Bypass",
+      "departmentId": "bariatric-metabolic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["RYGB", "Gastric Bypass Surgery"],
+      "description": "Creation of a small gastric pouch anastomosed directly to the jejunum for weight and reflux control.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0D16",
+      "active": true
+    },
+    {
+      "treatmentId": "bar-mini-bypass",
+      "treatmentName": "Mini Gastric Bypass (OAGB)",
+      "departmentId": "bariatric-metabolic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["One Anastomosis Gastric Bypass", "MGB"],
+      "description": "Single-loop laparoscopic gastric bypass combining restrictive and metabolic mechanisms.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0D16",
+      "active": true
+    },
+    {
+      "treatmentId": "bar-metabolic-diabetes",
+      "treatmentName": "Metabolic Diabetes Surgery",
+      "departmentId": "bariatric-metabolic-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Bariatric Surgery for Type 2 Diabetes"],
+      "description": "Metabolic gastrointestinal surgery aimed at glycaemic remission in obesity-associated Type 2 diabetes.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: 5A11 / 0D16",
+      "active": true
+    },
+
+    {
+      "treatmentId": "paed-congenital-heart",
+      "treatmentName": "Paediatric Congenital Heart Repair",
+      "departmentId": "paediatrics",
+      "category": "Surgical Procedure",
+      "synonyms": ["Paediatric Cardiac Surgery", "Tetralogy of Fallot", "VSD Closure"],
+      "description": "Corrective surgical repair of congenital cardiac anomalies in infants and children.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: LA85",
+      "active": true
+    },
+    {
+      "treatmentId": "paed-scoliosis",
+      "treatmentName": "Paediatric Scoliosis Correction Surgery",
+      "departmentId": "paediatrics",
+      "category": "Surgical Procedure",
+      "synonyms": ["Adolescent Idiopathic Scoliosis Instrumentation", "Growing Rod Surgery"],
+      "description": "Posterior spinal instrumentation or magnetically controlled growing rods for childhood scoliosis.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0SG",
+      "active": true
+    },
+    {
+      "treatmentId": "paed-nicu",
+      "treatmentName": "Neonatal Intensive Care (NICU)",
+      "departmentId": "paediatrics",
+      "category": "Critical Care",
+      "synonyms": ["Level III NICU Care", "Preterm Infant Support"],
+      "description": "Tertiary ventilator, incubator, and subspecialty care for premature or critically ill newborns.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: KA21",
+      "active": true
+    },
+    {
+      "treatmentId": "paed-bmt",
+      "treatmentName": "Paediatric Bone Marrow Transplant (Thalassaemia / Leukaemia)",
+      "departmentId": "paediatrics",
+      "category": "Transplant Procedure",
+      "synonyms": ["Childhood BMT", "Thalassaemia Stem Cell Transplant"],
+      "description": "Matched sibling or haploidentical stem cell transplantation for paediatric blood disorders.",
+      "procedureType": "Transplant",
+      "standardClassification": "ICD-10-PCS: 3023-3024",
+      "active": true
+    },
+
+    {
+      "treatmentId": "rheum-ra-biologics",
+      "treatmentName": "Rheumatoid Arthritis Biologic Therapy",
+      "departmentId": "rheumatology",
+      "category": "Condition & Therapy",
+      "synonyms": ["RA Management", "TNF Inhibitor Therapy", "JAK Inhibitor"],
+      "description": "Targeted biologic infusions and disease-activity monitoring for severe rheumatoid arthritis.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: FA20",
+      "active": true
+    },
+    {
+      "treatmentId": "rheum-lupus",
+      "treatmentName": "Systemic Lupus Erythematosus (SLE) Care",
+      "departmentId": "rheumatology",
+      "category": "Condition",
+      "synonyms": ["Lupus Nephritis Management", "SLE Multidisciplinary Care"],
+      "description": "Diagnostic autoantibody profiling and immunosuppressive care for systemic lupus flares.",
+      "procedureType": null,
+      "standardClassification": "WHO ICD-11: 4A40",
+      "active": true
+    },
+    {
+      "treatmentId": "rheum-ankylosing-spondylitis",
+      "treatmentName": "Ankylosing Spondylitis Management",
+      "departmentId": "rheumatology",
+      "category": "Condition & Therapy",
+      "synonyms": ["Axial Spondyloarthritis", "Biologic Spondylitis Care"],
+      "description": "Anti-TNF/IL-17 biologic therapy and spinal mobility rehabilitation for axial spondyloarthritis.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: FA92.0",
+      "active": true
+    },
+
+    {
+      "treatmentId": "endo-thyroid-cancer-rai",
+      "treatmentName": "Thyroid Cancer & Radioiodine Therapy",
+      "departmentId": "endocrinology",
+      "category": "Condition & Therapy",
+      "synonyms": ["RAI Ablation", "Papillary Thyroid Carcinoma Care"],
+      "description": "High-dose radioactive iodine (I-131) ablation and endocrine hormone suppression monitoring.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: 2D10",
+      "active": true
+    },
+    {
+      "treatmentId": "endo-parathyroidectomy",
+      "treatmentName": "Parathyroidectomy",
+      "departmentId": "endocrinology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Hyperparathyroidism Adenoma Surgery"],
+      "description": "Focused minimally invasive removal of hyperfunctioning parathyroid adenoma tissue.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0GBL-0GBR",
+      "active": true
+    },
+    {
+      "treatmentId": "endo-adrenalectomy",
+      "treatmentName": "Laparoscopic Adrenalectomy",
+      "departmentId": "endocrinology",
+      "category": "Surgical Procedure",
+      "synonyms": ["Pheochromocytoma Surgery", "Adrenal Tumour Removal"],
+      "description": "Keyhole excision of functioning or neoplastic adrenal gland tumours.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 0GT2-0GT3",
+      "active": true
+    },
+    {
+      "treatmentId": "endo-diabetes-optimisation",
+      "treatmentName": "Complex Diabetes & Insulin Pump Initiation",
+      "departmentId": "endocrinology",
+      "category": "Condition & Therapy",
+      "synonyms": ["Type 1 Diabetes Pump", "CGM Optimisation"],
+      "description": "Endocrinologist-led continuous glucose monitoring and insulin pump therapy setup.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: 5A10-5A11",
+      "active": true
+    },
+
+    {
+      "treatmentId": "vasc-evar",
+      "treatmentName": "Endovascular Aneurysm Repair (EVAR)",
+      "departmentId": "vascular-surgery",
+      "category": "Interventional Procedure",
+      "synonyms": ["EVAR", "Abdominal Aortic Aneurysm Stent Graft", "TEVAR"],
+      "description": "Catheter-delivered stent-graft placement to exclude abdominal or thoracic aortic aneurysms.",
+      "procedureType": "Interventional",
+      "standardClassification": "ICD-10-PCS: 04V0",
+      "active": true
+    },
+    {
+      "treatmentId": "vasc-varicose-evlt",
+      "treatmentName": "Varicose Veins Laser Ablation (EVLT / RFA)",
+      "departmentId": "vascular-surgery",
+      "category": "Interventional Procedure",
+      "synonyms": ["EVLT", "Venous Radiofrequency Ablation", "Varicose Vein Surgery"],
+      "description": "Daycare ultrasound-guided endovenous thermal closure of incompetent saphenous veins.",
+      "procedureType": "Interventional",
+      "standardClassification": "ICD-10-PCS: 065",
+      "active": true
+    },
+    {
+      "treatmentId": "vasc-carotid-endarterectomy",
+      "treatmentName": "Carotid Endarterectomy",
+      "departmentId": "vascular-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["CEA", "Carotid Plaque Surgery", "Carotid Stenting"],
+      "description": "Microsurgical removal of atherosclerotic plaque from the carotid artery to reduce stroke risk.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 03CH-03CK",
+      "active": true
+    },
+    {
+      "treatmentId": "vasc-av-fistula",
+      "treatmentName": "Dialysis AV Fistula Creation",
+      "departmentId": "vascular-surgery",
+      "category": "Surgical Procedure",
+      "synonyms": ["Arteriovenous Fistula", "Haemodialysis Access Surgery"],
+      "description": "Microvascular surgical connection between an artery and vein to establish durable dialysis access.",
+      "procedureType": "Surgical",
+      "standardClassification": "ICD-10-PCS: 031",
+      "active": true
+    },
+
+    {
+      "treatmentId": "emg-icu-stay",
+      "treatmentName": "Intensive Care Unit (ICU) Stabilisation",
+      "departmentId": "emergency-critical-care",
+      "category": "Critical Care",
+      "synonyms": ["Adult ICU Daily Cost", "Critical Care Monitoring"],
+      "description": "24/7 intensivist monitoring, invasive haemodynamic lines, and multi-organ ICU support.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "Critical Care Services",
+      "active": true
+    },
+    {
+      "treatmentId": "emg-polytrauma",
+      "treatmentName": "Polytrauma Emergency Stabilisation",
+      "departmentId": "emergency-critical-care",
+      "category": "Critical Care",
+      "synonyms": ["Trauma Resuscitation", "Major Trauma ICU"],
+      "description": "Coordinated emergency trauma surgery, blood transfusion, and critical care resuscitation.",
+      "procedureType": "Surgical",
+      "standardClassification": "WHO ICD-11: ND56",
+      "active": true
+    },
+    {
+      "treatmentId": "emg-sepsis",
+      "treatmentName": "Acute Sepsis Intensive Management",
+      "departmentId": "emergency-critical-care",
+      "category": "Condition & Therapy",
+      "synonyms": ["Septic Shock ICU Care", "Severe Sepsis Treatment"],
+      "description": "Broad-spectrum antimicrobials, vasopressors, and organ support in intensive care.",
+      "procedureType": "Non-Surgical / Medical",
+      "standardClassification": "WHO ICD-11: 1G40-1G41",
+      "active": true
+    },
+
+    {
+      "treatmentId": "other-second-opinion",
+      "treatmentName": "Multidisciplinary Second Opinion Review",
+      "departmentId": "other-not-sure",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Tumour Board Consultation", "Specialist Case Review"],
+      "description": "Specialist multidisciplinary review of existing imaging, pathology, and treatment plans.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "Specialty Consultation",
+      "active": true
+    },
+    {
+      "treatmentId": "other-executive-checkup",
+      "treatmentName": "Comprehensive Preventive Health Checkup",
+      "departmentId": "other-not-sure",
+      "category": "Diagnostic Evaluation",
+      "synonyms": ["Executive Health Screening", "Full Body Checkup India"],
+      "description": "Preventive laboratory, cardiac, imaging, and physician screening package for travellers.",
+      "procedureType": "Diagnostic",
+      "standardClassification": "Preventive Health Assessment",
+      "active": true
+    }
+  ]
+}
