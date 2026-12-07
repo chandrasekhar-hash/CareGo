@@ -676,8 +676,14 @@ export function createAuthHandlers(deps: AuthModuleDeps = {}) {
     const normalizedOrigin = originHeader.replace(/\/+$/, "").toLowerCase();
     const hostHeader = req.headers.host ? req.headers.host.toLowerCase() : "";
     const allowedOrigins = new Set<string>([
-      config.corsOrigin.replace(/\/+$/, "").toLowerCase(),
-      config.appBaseUrl.replace(/\/+$/, "").toLowerCase(),
+      ...config.corsOrigin
+        .split(",")
+        .map((origin) => origin.trim().replace(/\/+$/, "").toLowerCase())
+        .filter(Boolean),
+      ...config.appBaseUrl
+        .split(",")
+        .map((origin) => origin.trim().replace(/\/+$/, "").toLowerCase())
+        .filter(Boolean),
     ]);
     if (hostHeader) {
       allowedOrigins.add(`http://${hostHeader}`);

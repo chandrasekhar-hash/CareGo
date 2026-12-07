@@ -90,8 +90,18 @@ export function createApp(deps: AppDependencies = {}) {
   const authModule = createAuthHandlers(deps.authDeps);
   const inFlight = new Map<string, Promise<ValidatedResearchResponse>>();
 
+  const configuredCorsOrigins = config.corsOrigin
+    .split(",")
+    .map((origin) => origin.trim().replace(/\/+$/, ""))
+    .filter(Boolean);
+  const primaryCorsOrigin = configuredCorsOrigins[0] || "http://localhost:5173";
+
   app.use((req: Request, res: Response, next: NextFunction) => {
-    res.setHeader("Access-Control-Allow-Origin", config.corsOrigin);
+    const reqOrigin = req.headers.origin?.replace(/\/+$/, "");
+    const allowOrigin =
+      reqOrigin && configuredCorsOrigins.includes(reqOrigin) ? reqOrigin : primaryCorsOrigin;
+    res.setHeader("Access-Control-Allow-Origin", allowOrigin);
+    res.setHeader("Vary", "Origin");
     res.setHeader("Access-Control-Allow-Credentials", "true");
     res.setHeader("Access-Control-Allow-Methods", "GET,POST,PUT,PATCH,DELETE,OPTIONS");
     res.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization");
