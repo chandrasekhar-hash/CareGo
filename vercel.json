@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://hold-potential-patch-supplement.trycloudflare.com/api/:path*"
+      "destination": "https://mic-statutes-butterfly-horizon.trycloudflare.com/api/:path*"
     },
     {
       "source": "/((?!api/).*)",
