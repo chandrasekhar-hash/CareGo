@@ -825,4 +825,126 @@ describe("CareGo Universal Treatment Cost Estimation Engine", () => {
       server.close();
     }
   });
+
+  it("recovers cleanly when GroqCloud browser_search returns empty message.content with executed_tools results", async () => {
+    const app = createApp({
+      cache: new ResearchCache(24, false),
+      rateLimiter: new SlidingWindowRateLimiter(60_000, 10),
+      knowledgeStore: new DynamicKnowledgeStore(":memory:"),
+      catalogueStore: new TreatmentCatalogueStore(":memory:"),
+      researchFn: (universalInput) => {
+        let callCount = 0;
+        return researchUniversalTreatmentCosts(universalInput, {
+          groqConfigured: true,
+          groqApiKey: "test-key",
+          enableSecondarySearchFallback: false,
+          fxFetchFn: async () =>
+            new Response(
+              JSON.stringify({ result: "success", rates: { GBP: 0.009 } }),
+              { status: 200, headers: { "Content-Type": "application/json" } },
+            ),
+          fetchFn: async (_url, init) => {
+            callCount++;
+            const body = JSON.parse(String(init?.body || "{}")) as { model?: string };
+            if (callCount === 1) {
+              // 1st call returns HTTP 200 with empty content AND empty tools -> should retry fallback model
+              return new Response(
+                JSON.stringify({ choices: [{ message: { content: "", executed_tools: [] } }] }),
+                { status: 200, headers: { "Content-Type": "application/json" } },
+              );
+            }
+            if (callCount === 2) {
+              assert.equal(body.model, "openai/gpt-oss-120b");
+              // Fallback returns empty content BUT executed_tools contains grounded search results
+              return new Response(
+                JSON.stringify({
+                  choices: [
+                    {
+                      message: {
+                        content: "",
+                        executed_tools: [
+                          {
+                            arguments: JSON.stringify({ query: "Angioplasty private cost UK GBP" }),
+                            output: "Spire Healthcare UK coronary angioplasty package: £5500-£7200 https://www.spirehealthcare.com/angioplasty",
+                          },
+                          {
+                            arguments: JSON.stringify({ query: "Angioplasty cost India hospital INR" }),
+                            output: "Apollo Hospitals Chennai PTCA package: ₹140000-₹220000 https://www.apollohospitals.com/angioplasty",
+                          },
+                        ],
+                      },
+                    },
+                  ],
+                }),
+                { status: 200, headers: { "Content-Type": "application/json" } },
+              );
+            }
+            // 3rd call is the structured JSON extraction over executed_tools text
+            return new Response(
+              JSON.stringify({
+                choices: [
+                  {
+                    message: {
+                      content: JSON.stringify({
+                        treatment: { name: "Coronary Angioplasty", condition: "CAD", specialty: "Cardiology" },
+                        comparison: {
+                          homeCountry: {
+                            pricingScope: "Private hospital package",
+                            sources: [
+                              {
+                                sourceName: "Spire Healthcare",
+                                hospitalOrPublisher: "Spire Healthcare",
+                                url: "https://www.spirehealthcare.com/angioplasty",
+                                priceMinimum: 5500,
+                                priceMaximum: 7200,
+                                currency: "GBP",
+                                pricingType: "Official published hospital package",
+                                dateAccessed: "2026-12-08",
+                              },
+                            ],
+                          },
+                          destinationCountry: {
+                            pricingScope: "Hospital cardiology package",
+                            sources: [
+                              {
+                                sourceName: "Apollo Hospitals",
+                                hospitalOrPublisher: "Apollo Hospitals",
+                                url: "https://www.apollohospitals.com/angioplasty",
+                                priceMinimum: 140000,
+                                priceMaximum: 220000,
+                                currency: "INR",
+                                pricingType: "Official published hospital package",
+                                dateAccessed: "2026-12-08",
+                              },
+                            ],
+                          },
+                        },
+                        comparability: { status: "comparable", notes: ["Both quote private angioplasty."] },
+                        costFactors: ["Stent selection"],
+                      }),
+                    },
+                  },
+                ],
+              }),
+              { status: 200, headers: { "Content-Type": "application/json" } },
+            );
+          },
+        });
+      },
+    });
+
+    const server = app.listen(0);
+    try {
+      const { port } = server.address() as AddressInfo;
+      const res = await postResearch(`http://127.0.0.1:${port}`, {
+        treatment: "Angioplasty",
+        homeCountry: "United Kingdom",
+        destinationCountry: "India",
+      });
+      assert.equal(res.status, 200);
+      assert.equal(res.data.status, "success");
+    } finally {
+      server.close();
+    }
+  });
 });

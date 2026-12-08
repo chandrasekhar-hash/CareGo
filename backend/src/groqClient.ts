@@ -800,7 +800,7 @@ async function runSingleCountryFallback(
           ],
           tools: [{ type: "browser_search" }],
           tool_choice: "required",
-          max_completion_tokens: 900,
+          max_completion_tokens: 1800,
         }),
       },
       { ...options, signal, deadlineMs },
@@ -943,7 +943,7 @@ export async function researchUniversalTreatmentCosts(
           ],
           tools: [{ type: "browser_search" }],
           tool_choice: "required",
-          max_completion_tokens: Math.max(1400, maxOutputTokens),
+          max_completion_tokens: Math.max(2800, maxOutputTokens),
         }),
       },
       { ...options, signal: controller.signal, deadlineMs },
@@ -1013,7 +1013,7 @@ export async function researchUniversalTreatmentCosts(
       );
     }
 
-    const searchJson = (await searchRes.json()) as {
+    let searchJson = (await searchRes.json()) as {
       choices?: Array<{
         message?: {
           content?: string;
@@ -1022,9 +1022,34 @@ export async function researchUniversalTreatmentCosts(
       }>;
     };
 
-    const researchMessage = searchJson.choices?.[0]?.message;
-    const researchText = researchMessage?.content?.trim();
-    if (!researchText) {
+    const collectToolOutputsText = (
+      tools: Array<{ arguments?: string; output?: string }> | undefined,
+    ): string => {
+      if (!Array.isArray(tools) || tools.length === 0) return "";
+      return tools
+        .map((t, idx) => (t?.output ? `[Search Tool Output ${idx + 1}]\n${t.output}` : ""))
+        .filter(Boolean)
+        .join("\n\n")
+        .slice(0, 14000);
+    };
+
+    let researchMessage = searchJson.choices?.[0]?.message;
+    let researchText = researchMessage?.content?.trim() || "";
+    let toolOutputsText = collectToolOutputsText(researchMessage?.executed_tools);
+
+    if (!researchText && !toolOutputsText && fallbackModel && activeModel !== fallbackModel && deadlineMs - nowFn() > 6000) {
+      activeModel = fallbackModel;
+      const retryRes = await invokeSearch(fallbackModel);
+      if (retryRes.ok) {
+        searchJson = (await retryRes.json()) as typeof searchJson;
+        researchMessage = searchJson.choices?.[0]?.message;
+        researchText = researchMessage?.content?.trim() || "";
+        toolOutputsText = collectToolOutputsText(researchMessage?.executed_tools);
+      }
+    }
+
+    const effectiveResearchText = researchText || toolOutputsText;
+    if (!effectiveResearchText) {
       throw new ResearchApiError(
         "GroqCloud browser_search did not return research content.",
         502,
@@ -1036,7 +1061,7 @@ export async function researchUniversalTreatmentCosts(
 
     const groundedUrls = collectGroundedUrls(researchMessage?.executed_tools);
     const executedQueries = collectExecutedQueries(researchMessage?.executed_tools);
-    let parsedJson: unknown | null = tryParseEmbeddedJson(researchText);
+    let parsedJson: unknown | null = researchText ? tryParseEmbeddedJson(researchText) : null;
 
     if (!parsedJson) {
       const groundedList = [...groundedUrls].slice(0, 15).join("\n");
@@ -1065,7 +1090,7 @@ Destination Country: ${input.destinationCountry.countryName}
 Access Date: ${nowIso.slice(0, 10)}
 
 Research notes:
-${researchText}
+${effectiveResearchText}
 
 Grounded URLs:
 ${groundedList || "(None)"}
@@ -1074,7 +1099,7 @@ Return valid JSON matching: { "treatment", "comparison": { "homeCountry", "desti
               },
             ],
             response_format: { type: "json_object" },
-            max_completion_tokens: Math.max(1400, maxOutputTokens),
+            max_completion_tokens: Math.max(1800, maxOutputTokens),
           }),
         },
         { ...options, signal: controller.signal, deadlineMs },
